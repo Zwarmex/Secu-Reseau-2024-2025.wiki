@@ -4,7 +4,7 @@
 
 **Schéma :**
 
-![image](https://github.com/user-attachments/assets/63ce2383-47f2-4294-ba8d-119601545df9)
+![image](https://github.com/user-attachments/assets/3c355824-f190-475a-aa0e-52b35fbce52f)
 
 
 1) Vérifiez la connectivité de IT-01 et de RED-01 en générant du trafic vers Internet.
